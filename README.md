@@ -1,2 +1,4 @@
-# You-don-t-need-to-know
-I like 🍁x😺 and 🐟x🦎
+MY FAV CHARACS^_^
+-shizuka Kuze
+-kinich
+-xingqiu
